@@ -288,7 +288,7 @@ does not re-run the deployment.
   requirement or reference identifiers resolve to anything real. The checker
   mirrors only part of the 1.3.0 schema: `metadata.author.type` and
   `target.type` must be members of the closed `#EntityType` enum (`Human`,
-  `Software`, `Software Assisted`), which is why the minimal skeleton is 499
+  `Software`,`Group`, `Software Assisted`), which is why the minimal skeleton is 499
   bytes; fields such as `confidence-level` are not validated.
 - **Most malformed classes assert "must not seal".** For `schema-invalid` and
   `json-invalid` cases the service rejects, `expected` says the record must end
